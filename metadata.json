@@ -1,0 +1,6 @@
+{
+  "name": "Resume Parser & Job Matcher",
+  "description": "An AI-powered application to parse student resumes, match them against campus placement job descriptions, and provide dynamic feedback with matching scores and resume optimization suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
